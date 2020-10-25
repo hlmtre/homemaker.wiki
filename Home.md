@@ -1,0 +1,1 @@
+[docs.rs](https://docs.rs/hm/0.3.4/hm/)
